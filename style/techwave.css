@@ -1,3 +1,67 @@
-body{
-    background-color: aqua;
+
+.inter{
+  font-family: "Inter", sans-serif;
 }
+
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body{
+    margin: 0 auto;
+}
+
+:root{
+    --dark: #1A0B2E;
+}
+
+.primary-btn{
+    background: linear-gradient(to left  bottom, #9100F8, #FB09B4, #F7E93F);
+    padding: 12px 16px;
+    border-radius: 20px;
+    font-size: 1rem;
+    color: white;
+    font-weight: 600;
+    border: none;
+
+}
+
+
+/* main design */
+
+/* navbar */
+.heading{
+    max-width: 1600px;
+    width: 100%;
+    background-color: var(--dark);
+    padding: 10px 0;
+    justify-content: space-around;
+    display: flex;
+    align-items: center;
+}
+
+.logo a{
+    font-size: 2rem;
+    font-weight: 800;
+    color: white;
+    text-decoration: none;
+}
+.logo span{
+   background: linear-gradient(to top left, #9100F8, #FB09B4, #F7E93F);
+   background-clip: text;
+   color: transparent;
+}
+
+.heading .menu{
+    display: flex;
+    gap: 32px;
+}
+
+.heading .menu a{
+    text-decoration: none;
+    font-size: 1rem;
+    font-weight: 500;
+    color: white;
+ }
