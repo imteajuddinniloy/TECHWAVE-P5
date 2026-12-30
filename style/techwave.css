@@ -1,24 +1,24 @@
-
-.inter{
-  font-family: "Inter", sans-serif;
+.inter {
+    font-family: "Inter", sans-serif;
 }
 
-*{
+* {
     box-sizing: border-box;
     margin: 0;
     padding: 0;
 }
 
-body{
+body {
     margin: 0 auto;
+    max-width: 1600px;
 }
 
-:root{
+:root {
     --dark: #1A0B2E;
 }
 
-.primary-btn{
-    background: linear-gradient(to left  bottom, #9100F8, #FB09B4, #F7E93F);
+.primary-btn {
+    background: linear-gradient(to left bottom, #9100F8, #FB09B4, #F7E93F);
     padding: 12px 16px;
     border-radius: 20px;
     font-size: 1rem;
@@ -32,7 +32,7 @@ body{
 /* main design */
 
 /* navbar */
-.heading{
+.heading {
     max-width: 1600px;
     width: 100%;
     background-color: var(--dark);
@@ -42,26 +42,90 @@ body{
     align-items: center;
 }
 
-.logo a{
+.logo a {
     font-size: 2rem;
     font-weight: 800;
     color: white;
     text-decoration: none;
 }
-.logo span{
-   background: linear-gradient(to top left, #9100F8, #FB09B4, #F7E93F);
-   background-clip: text;
-   color: transparent;
+
+.logo span {
+    background: linear-gradient(to left bottom, #9100F8, #FB09B4, #F7E93F);
+    background-clip: text;
+    color: transparent;
 }
 
-.heading .menu{
+.heading .menu {
     display: flex;
     gap: 32px;
 }
 
-.heading .menu a{
+.heading .menu a {
     text-decoration: none;
     font-size: 1rem;
     font-weight: 500;
     color: white;
- }
+}
+
+/* banner */
+.banner {
+    background: var(--dark) url("../assets/hero-bg.png");
+    background-size: cover;
+    background-position: center;
+    min-height: 760px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding-top: 80px;
+    text-align: center;
+}
+
+.banner .icon {
+    position: relative;
+    max-width: 350px;
+    width: 100%;
+    aspect-ratio: 1/1;
+    background: url("../assets/hero-circle.png");
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.banner .icon .badge {
+    font-size: 1.20rem;
+    font-weight: 600;
+    position: absolute;
+    top: 10%;
+    right: 2%;
+    background-color: #00FF88;
+    padding: 8px 16px;
+    border-radius: 20px;
+    box-shadow: 0 3PX 30px #00FF88;
+}
+
+/* banner-content */
+.banner .banner-content h1 {
+    font-size: 5rem;
+    color: white;
+    font-weight: 800;
+    margin: 40px 0 8px 0;
+
+}
+
+.banner .banner-content p {
+    font-size: 1rem;
+    color: white;
+    margin-bottom: 24px;
+}
+
+.second-btn {
+    margin-left: 8px;
+    padding: 12px 16px;
+    border-radius: 20px;
+    font-size: 1rem;
+    color: #00FF88;
+    font-weight: 600;
+    border: 2px solid #00FF88;
+    background: none;
+
+}
