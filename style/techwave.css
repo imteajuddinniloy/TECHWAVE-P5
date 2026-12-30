@@ -193,3 +193,65 @@ body {
     margin-bottom: 16px;
     
 }
+
+/* features */
+.features{
+    max-width: 1600px;
+    width: 100%;
+    background-color: var(--dark-2);
+    padding: 120px 0;
+}
+.features h2{
+   font-size: 3rem;
+    font-weight: 700;
+    margin-bottom: 40px;
+    text-align: center;
+    color: white;
+}
+.features .features-cards{
+    max-width: 1200px;
+    width: 100%;
+    margin: 0 auto;
+
+    display: grid;
+    gap: 30px;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: 240px 240px 273px;
+}
+.features .features-cards .card{
+    padding: 40px;
+    border-radius: 40px;
+    background-color: #351165;
+    color: white;
+     display: grid;
+     align-content: center;
+}
+
+.features-cards .card h3{
+    font-size: 1.8rem;
+    font-weight: 700;
+    margin: 16px 0;
+}
+.features-cards .card p{
+    font-size: 1rem;
+    line-height: 1.5em;
+    font-weight: 400;
+}
+
+/* features-cards */
+.features-cards .one{
+    grid-row: span 2;
+}
+.features-cards .two{
+    grid-column: span 2;
+}
+.features-cards .three{
+    grid-column: span 2;
+}
+.features-cards .four{
+    grid-column: span 2;
+}
+.features-cards .five img{
+    width: 60px;
+    aspect-ratio: 1/1;
+}
