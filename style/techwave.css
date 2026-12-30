@@ -15,6 +15,7 @@ body {
 
 :root {
     --dark: #1A0B2E;
+    --dark-2: #230E3D;
 }
 
 .primary-btn {
@@ -114,8 +115,10 @@ body {
 
 .banner .banner-content p {
     font-size: 1rem;
+    font-weight: 300;
     color: white;
     margin-bottom: 24px;
+    opacity: 80%;
 }
 
 .second-btn {
@@ -127,5 +130,66 @@ body {
     font-weight: 600;
     border: 2px solid #00FF88;
     background: none;
+}
 
+/* about */
+#about{
+    background-color: var(--dark);
+    text-align: center;
+    padding-bottom: 120px;
+   
+}
+
+#about .about-content{
+    max-width: 1200px;
+    width: 100%;
+    color: white;
+    padding: 50px 0 80px 0;
+    margin: 0 auto;
+    
+}
+
+#about .about-content h2{
+    font-size: 3rem;
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+#about .about-content p{
+    font-size: 1rem;
+    font-weight: 300;
+    opacity: 80%;
+    line-height: 2em;
+    margin-bottom: 100px;
+
+}
+#about .about-content hr{
+    max-width: 1200px;
+    width: 100%;
+    opacity: 30%;
+}
+
+/* performance */
+.performance{
+    max-width: 1200px;
+    width: 100%;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    color: white;
+}
+
+.performance-card p{
+    font-size: 3rem;
+    font-weight:900;
+    color: #00FF88;
+    margin-bottom: 5px;
+}
+.performance-card h4{
+    font-size: 1rem;
+    font-weight:300;
+    letter-spacing: 2px;
+    color: #ffffff;
+    opacity: 80%;
+    margin-bottom: 16px;
+    
 }
