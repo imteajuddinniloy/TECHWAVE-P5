@@ -133,28 +133,29 @@ body {
 }
 
 /* about */
-#about{
+#about {
     background-color: var(--dark);
     text-align: center;
     padding-bottom: 120px;
-   
+
 }
 
-#about .about-content{
+#about .about-content {
     max-width: 1200px;
     width: 100%;
     color: white;
     padding: 50px 0 80px 0;
     margin: 0 auto;
-    
+
 }
 
-#about .about-content h2{
+#about .about-content h2 {
     font-size: 3rem;
     font-weight: 700;
     margin-bottom: 20px;
 }
-#about .about-content p{
+
+#about .about-content p {
     font-size: 1rem;
     font-weight: 300;
     opacity: 80%;
@@ -162,14 +163,15 @@ body {
     margin-bottom: 100px;
 
 }
-#about .about-content hr{
+
+#about .about-content hr {
     max-width: 1200px;
     width: 100%;
     opacity: 30%;
 }
 
 /* performance */
-.performance{
+.performance {
     max-width: 1200px;
     width: 100%;
     margin: 0 auto;
@@ -178,37 +180,40 @@ body {
     color: white;
 }
 
-.performance-card p{
+.performance-card p {
     font-size: 3rem;
-    font-weight:900;
+    font-weight: 900;
     color: #00FF88;
     margin-bottom: 5px;
 }
-.performance-card h4{
+
+.performance-card h4 {
     font-size: 1rem;
-    font-weight:300;
+    font-weight: 300;
     letter-spacing: 2px;
     color: #ffffff;
     opacity: 80%;
     margin-bottom: 16px;
-    
+
 }
 
 /* features */
-.features{
+.features {
     max-width: 1600px;
     width: 100%;
     background-color: var(--dark-2);
     padding: 120px 0;
 }
-.features h2{
-   font-size: 3rem;
+
+.features h2 {
+    font-size: 3rem;
     font-weight: 700;
     margin-bottom: 40px;
     text-align: center;
     color: white;
 }
-.features .features-cards{
+
+.features .features-cards {
     max-width: 1200px;
     width: 100%;
     margin: 0 auto;
@@ -218,53 +223,60 @@ body {
     grid-template-columns: repeat(3, 1fr);
     grid-template-rows: 240px 240px 273px;
 }
-.features .features-cards .card{
+
+.features .features-cards .card {
     padding: 40px;
     border-radius: 40px;
     background-color: #351165;
     color: white;
-     display: grid;
-     align-content: center;
+    display: grid;
+    align-content: center;
 }
 
-.features-cards .card h3{
+.features-cards .card h3 {
     font-size: 1.8rem;
     font-weight: 700;
     margin: 16px 0;
 }
-.features-cards .card p{
+
+.features-cards .card p {
     font-size: 1rem;
     line-height: 1.5em;
     font-weight: 400;
 }
 
 /* features-cards */
-.features-cards .one{
+.features-cards .one {
     grid-row: span 2;
 }
-.features-cards .two{
+
+.features-cards .two {
     grid-column: span 2;
 }
-.features-cards .three{
+
+.features-cards .three {
     grid-column: span 2;
 }
-.features-cards .four{
+
+.features-cards .four {
     grid-column: span 2;
 }
-.features-cards .five img{
+
+.features-cards .five img {
     width: 60px;
     aspect-ratio: 1/1;
 }
 
 /* featured-episodes */
-.featured-episodes{
+.featured-episodes {
     margin: 0 auto;
     padding: 120px 0;
     background-color: var(--dark);
     color: white;
 }
-.featured-episodes h2{
- font-size: 3rem;
+
+.featured-episodes h2 {
+    font-size: 3rem;
     font-weight: 700;
     margin-bottom: 20px;
     color: white;
@@ -272,33 +284,38 @@ body {
     margin-bottom: 40px;
 }
 
-.episodes{
+.episodes {
     max-width: 1200px;
     width: 100%;
     margin: 0 auto;
     display: flex;
     gap: 30px;
 }
-.episodes .episode-card iframe{
+
+.episodes .episode-card iframe {
     width: 100%;
 
 }
-.episodes .episode-card{
+
+.episodes .episode-card {
     background-color: #250D44;
     border-radius: 20px;
     max-width: 380px;
     width: 100%;
 }
-.episodes .episode-card .card-content{
+
+.episodes .episode-card .card-content {
     padding: 24px 24px;
-    
+
 }
-.episodes .episode-card h3{
+
+.episodes .episode-card h3 {
     font-size: 1.5rem;
     font-weight: 700;
     margin-bottom: 12px;
 }
-.episodes .episode-card p{
+
+.episodes .episode-card p {
     font-size: 1rem;
     font-weight: 400;
     line-height: 1.5em;
@@ -306,7 +323,7 @@ body {
     margin-bottom: 12px;
 }
 
-.episodes .episode-card .time{
+.episodes .episode-card .time {
     display: flex;
     align-items: center;
     font-size: 1rem;
@@ -314,4 +331,111 @@ body {
     gap: 6px;
     color: #00FF88;
     opacity: 100%;
+}
+
+/* host  */
+.host {
+    background-color: var(--dark);
+    color: white;
+    padding-bottom: 120px;
+}
+
+.host h2 {
+    font-size: 3rem;
+    font-weight: 700;
+    margin-bottom: 20px;
+    color: white;
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.host .host-profile {
+    max-width: 1200px;
+    width: 100%;
+    margin: 0 auto;
+    padding: 40px;
+    background-color: var(--dark-2);
+    border-radius: 20px;
+
+    display: flex;
+    align-items: center;
+    gap: 24px;
+}
+
+.host .host-profile .host-speach h3 {
+    font-size: 2rem;
+    font-weight: 700;
+    margin-bottom: 16px;
+}
+
+.host .host-profile .host-speach p {
+    font-size: 1rem;
+    font-weight: 400;
+    line-height: 1.5em;
+    opacity: 55%;
+    margin-bottom: 12px;
+}
+
+.host .host-profile .host-speach .host-social-links {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    list-style-type: none;
+
+}
+
+.host-social-links li a{
+    border: 2px solid #533C72;
+    border-radius: 50%;
+    padding: 10px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+
+}
+
+.social-links li a img{
+    width: 16px;
+    aspect-ratio: 1/1;
+}
+
+/* footer  */
+footer{
+    color: white;
+    padding: 120px 0;
+    background: url(/assets/footer-bg.png);
+    background-position: center;
+    max-width: 1600px;
+    width: 100%;
+    min-height: 412px;
+    text-align: center;
+}
+footer h2{
+    font-size: 3.75rem;
+    font-weight: 800;
+    margin-bottom: 12px;
+}
+footer .company-social-links{
+    display: flex;
+    justify-content: center; 
+    gap: 40px;
+    list-style-type: none;
+    margin-bottom: 32px;
+}
+footer .company-social-links li a{
+    display: flex;
+    text-decoration: none;
+    gap: 8px;
+    font-size: 1rem;
+    font-weight: medium;
+
+}
+.company-social-links li a{
+    color: rgba(255, 255, 255, .55) !important;
+}
+
+footer .copy-right{
+    opacity: 55%;
 }
