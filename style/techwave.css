@@ -2,6 +2,10 @@
     font-family: "Inter", sans-serif;
 }
 
+html {
+    scroll-behavior: smooth;
+}
+
 * {
     box-sizing: border-box;
     margin: 0;
@@ -11,6 +15,13 @@
 body {
     margin: 0 auto;
     max-width: 1600px;
+}
+
+.heading .menu-icon {
+    display: none;
+}
+.heading .hide{
+    display: block;
 }
 
 :root {
@@ -262,7 +273,7 @@ body {
     grid-column: span 2;
 }
 
-.features-cards .five img {
+.features-cards .four img {
     width: 60px;
     aspect-ratio: 1/1;
 }
@@ -334,13 +345,13 @@ body {
 }
 
 /* host  */
-.host {
+#host {
     background-color: var(--dark);
     color: white;
     padding-bottom: 120px;
 }
 
-.host h2 {
+#host h2 {
     font-size: 3rem;
     font-weight: 700;
     margin-bottom: 20px;
@@ -349,7 +360,7 @@ body {
     margin-bottom: 40px;
 }
 
-.host .host-profile {
+#host .host-profile {
     max-width: 1200px;
     width: 100%;
     margin: 0 auto;
@@ -362,13 +373,13 @@ body {
     gap: 24px;
 }
 
-.host .host-profile .host-speach h3 {
+#host .host-profile .host-speach h3 {
     font-size: 2rem;
     font-weight: 700;
     margin-bottom: 16px;
 }
 
-.host .host-profile .host-speach p {
+#host .host-profile .host-speach p {
     font-size: 1rem;
     font-weight: 400;
     line-height: 1.5em;
@@ -376,7 +387,7 @@ body {
     margin-bottom: 12px;
 }
 
-.host .host-profile .host-speach .host-social-links {
+#host .host-profile .host-speach .host-social-links {
     display: flex;
     align-items: center;
     gap: 10px;
@@ -384,7 +395,7 @@ body {
 
 }
 
-.host-social-links li a{
+.host-social-links li a {
     border: 2px solid #533C72;
     border-radius: 50%;
     padding: 10px;
@@ -396,13 +407,13 @@ body {
 
 }
 
-.social-links li a img{
+.social-links li a img {
     width: 16px;
     aspect-ratio: 1/1;
 }
 
 /* footer  */
-footer{
+footer {
     color: white;
     padding: 120px 0;
     background: url(/assets/footer-bg.png);
@@ -412,19 +423,22 @@ footer{
     min-height: 412px;
     text-align: center;
 }
-footer h2{
+
+footer h2 {
     font-size: 3.75rem;
     font-weight: 800;
     margin-bottom: 12px;
 }
-footer .company-social-links{
+
+footer .company-social-links {
     display: flex;
-    justify-content: center; 
+    justify-content: center;
     gap: 40px;
     list-style-type: none;
     margin-bottom: 32px;
 }
-footer .company-social-links li a{
+
+footer .company-social-links li a {
     display: flex;
     text-decoration: none;
     gap: 8px;
@@ -432,10 +446,146 @@ footer .company-social-links li a{
     font-weight: medium;
 
 }
-.company-social-links li a{
+
+.company-social-links li a {
     color: rgba(255, 255, 255, .55) !important;
 }
 
-footer .copy-right{
+footer .copy-right {
     opacity: 55%;
+}
+
+/* Mobile Device */
+@media screen and (max-width: 576px) {
+
+
+    /* navbar */
+    #host h2,
+    .featured-episodes h2,
+    .features h2,
+    #about .about-content h2 {
+        font-size: 2rem;
+    }
+
+ .heading .menu-icon{
+    display: block;
+ }
+
+  .heading .hide{
+    display: none;
+  }
+  .heading{
+    padding: 10px 20px;
+  }
+
+    .banner {
+        background-size: 440px 466px;
+        min-height: 600px;
+        background-repeat: no-repeat;
+        justify-content: center;
+        padding: 0 20px;
+    }
+
+    .banner .icon {
+        max-width: 200px;
+        background-size: 200px 200px;
+        background-repeat: no-repeat;
+        top: 23%;
+        position: absolute;
+    }
+
+    .banner-content {
+        position: absolute;
+        padding: 20px;
+        top: 41%;
+    }
+
+    .banner .icon img {
+        max-width: 80px;
+        width: 100%;
+    }
+
+    .banner .icon .badge {
+        top: 4%;
+        right: 0%;
+    }
+
+    .banner .banner-content h1 {
+        font-size: 2.5rem;
+    }
+
+    #about {
+        padding: 40px 20px;
+    }
+
+    #about .about-content {
+        padding: 40px 0 40px 0;
+    }
+
+    #about .about-content p {
+        margin-bottom: 40px;
+    }
+
+    .performance {
+        grid-template-columns: repeat(2, 1fr);
+        align-content: space-between;
+    }
+
+    .features {
+        padding: 40px 20px;
+    }
+
+    .features .features-cards {
+        grid-template-columns: repeat(1, 1fr);
+    }
+
+    .features-cards .card p {
+        overflow: scroll;
+    }
+
+    .features .features-cards .card {
+        padding: 24px;
+        grid-column: auto;
+        grid-row: auto;
+
+    }
+
+    .featured-episodes {
+        padding: 40px 20px;
+    }
+
+    .episodes {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .episodes .episode-card .card-content {
+        padding: 0px 24px;
+    }
+
+    #host {
+        padding-bottom: 40px;
+    }
+
+    #host .host-profile {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    #host .host-profile .host-speach .host-social-links {
+        justify-content: center;
+    }
+
+    footer {
+        min-height: 248px;
+        padding: 40px 20px;
+    }
+
+    footer h2 {
+        font-size: 2rem;
+    }
+
+    footer .company-social-links {
+        flex-wrap: wrap;
+    }
 }
