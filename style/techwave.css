@@ -197,9 +197,12 @@ body {
     font-weight: 900;
     color: #00FF88;
     margin-bottom: 5px;
-      display: flex;
+    display: flex;
+    justify-content: center;
     align-items: center;
 }
+
+
 
 .performance-card h4 {
     font-size: 1rem;
@@ -426,7 +429,7 @@ body {
 footer {
     color: white;
     padding: 120px 0;
-    background: var(--dark-2) url(assets/footer-bg.png);
+    background: var(--dark-2) url(../assets/footer-bg.png);
     background-position: center;
     max-width: 1600px;
     width: 100%;
@@ -480,6 +483,11 @@ footer .copy-right {
     #host .host-profile .host-speach h3,
     .features-cards .card h3 {
         font-size: 1.7rem;
+    }
+
+    .primary-btn,
+    .second-btn{
+        font-size: .9rem;
     }
 
     .heading .menu-icon {
@@ -552,9 +560,10 @@ footer .copy-right {
         font-size: 2rem;
         line-height: 1.2;
     }
+
     .performance-card .star {
         line-height: 0;
-        font-size: 2rem;
+        font-size: 1.8rem;
     }
 
     .performance-card h4 {
@@ -619,10 +628,12 @@ footer .copy-right {
     footer h2 {
         font-size: 2rem;
     }
-footer .company-social-links {
-    gap: 16px;
-    margin-bottom: 16px;
-}
+
+    footer .company-social-links {
+        gap: 16px;
+        margin-bottom: 16px;
+    }
+
     footer .company-social-links {
         flex-wrap: wrap;
     }
